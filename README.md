@@ -1,6 +1,6 @@
 # Starter songs
 
-Free songs with steps, for StepMania and other apps that read its files. Download [starter-songs-1.zip](starter-songs-1.zip).
+Free songs with steps, for StepMania and other apps that read its files. Download [starter-songs-2.zip](starter-songs-2.zip).
 
 The songs are from [OutFox Serenity](https://github.com/TeamRizu/OutFox-Serenity). Each one keeps its own licence, shown below and in its `credits.txt`. If you share them, keep the credits.
 
@@ -64,35 +64,6 @@ The songs are from [OutFox Serenity](https://github.com/TeamRizu/OutFox-Serenity
 - Charts for other kinds of game were left out.
 - The original artwork was replaced.
 
-## Some Things Must by Sevish
-
-**Music**
-
-- Sevish. CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-**Steps**
-
-- Beginner 2: Daniel Rotwind
-- Easy 9: Sevish
-- Challenge 16: Sudospective
-- Medium 10: -YOSEFU-
-- Hard 13: -YOSEFU-
-- CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-**Artwork**
-
-- Jack5, CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-
-**Source**
-
-- OutFox Serenity, https://github.com/TeamRizu/OutFox-Serenity
-
-**Changes**
-
-- The music was converted to Ogg Vorbis.
-- Charts for other kinds of game were left out.
-- The artwork was resized.
-
 ## Sweeteners by Jack5
 
 **Music**
@@ -119,33 +90,3 @@ The songs are from [OutFox Serenity](https://github.com/TeamRizu/OutFox-Serenity
 - The music was converted to Ogg Vorbis.
 - Charts for other kinds of game were left out.
 - The artwork was resized.
-
-## What Year Is This by Sevish
-
-**Music**
-
-- Sevish. CC BY 3.0, https://creativecommons.org/licenses/by/3.0/
-
-**Steps**
-
-- Beginner 1: Marukomuru
-- Easy 5: Marukomuru
-- Medium 8: Marukomuru
-- Hard 14: Marukomuru
-- Challenge 17: Marukomuru
-- CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
-
-**Artwork**
-
-- Made for this pack
-
-**Source**
-
-- OutFox Serenity, https://github.com/TeamRizu/OutFox-Serenity
-
-**Changes**
-
-- The music was converted to Ogg Vorbis.
-- Charts for other kinds of game were left out.
-- The original artwork was replaced.
-
